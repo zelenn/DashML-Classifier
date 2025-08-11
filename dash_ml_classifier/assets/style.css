@@ -1,0 +1,46 @@
+/* assets/style.css */
+
+/* Global body style */
+body {
+    background-color: #f5f4ed;
+    font-family: Arial, sans-serif;
+    color: #252320;
+}
+
+/* Header title styling */
+.header-title {
+    margin-top: 1.5rem;
+    text-align: center !important;
+}
+
+/* Language dropdown styling */
+.language-dropdown {
+    width: 150px;
+    float: right;
+    margin-top: 10px;
+}
+
+/* Container for tables */
+.table-container {
+    overflow-x: auto;
+}
+
+/* DataTable basic styling */
+.data-table {
+    white-space: normal;
+    height: auto;
+}
+
+/* Override Dash DataTable header styling */
+.dash-spreadsheet-container .dash-header, 
+.dash-spreadsheet-container .dash-cell--header {
+    background-color: rgb(48, 139, 46) !important;
+    color: white !important;
+}
+
+/* Styling for confusion matrix header*/
+.confusion-header {
+    background-color: #d97d00 !important;
+    color: rgb(237, 231, 195) !important;
+    font-weight: bold;
+}
